@@ -1,5 +1,5 @@
 # TouchpadMedia
-
+![TouchpadMedia gestures](guide.png)
 A lightweight Windows 10/11 background utility that turns your **Windows Precision Touchpad** into a dedicated media controller—without accidental cursor jumping.
 
 ## Features
