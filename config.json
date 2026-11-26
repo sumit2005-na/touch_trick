@@ -1,0 +1,17 @@
+{
+  "right_edge_x": 0.9,
+  "vol_step_height": 0.03,
+  "corner_size": 0.12,
+  "tap_timeout_ms": 200,
+  "tap_max_move": 0.04,
+  "tap_cooldown_ms": 300,
+  "max_vol_per_sec": 20.0,
+  "debug_mode": false,
+  "enabled_gestures": {
+    "right_edge_volume": true,
+    "top_left_play_pause": true,
+    "top_right_mute": true,
+    "bottom_left_prev": true,
+    "bottom_right_next": true
+  }
+}
